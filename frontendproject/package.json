@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "postbuild": "xcopy /E /Y /I \"dist\\*\" \"..\\RiskApi\\wwwroot\\\"",
+    "postbuild": "xcopy /E /Y /I \"dist\\*\" \"..\\Backend\\wwwroot\\\"",
     "lint": "eslint .",
     "preview": "vite preview"
   },
