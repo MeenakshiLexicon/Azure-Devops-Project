@@ -6,6 +6,7 @@ using System.Text.Json;
 using RiskApi.Configurations;
 using RiskApi.Application.Models;
 using RiskApi.Application.Interfaces;
+using RiskApi.Application.Services;
 using Newtonsoft.Json;
 
 namespace RiskApi.Api.Controllers
