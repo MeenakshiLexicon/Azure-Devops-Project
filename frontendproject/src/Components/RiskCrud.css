@@ -1,0 +1,105 @@
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+
+.risk-table {
+  width: 100%;
+  border-collapse: collapse; 
+}
+
+.risk-table, 
+.risk-table th, 
+.risk-table td {
+  border: 1px solid #000;
+}
+
+.risk-table th, 
+.risk-table td {
+  text-align: center;
+  vertical-align: middle;
+  padding: 16px 12px; 
+}
+
+.risk-table th {
+  font-weight: bold;
+  background-color: #343a40; 
+  color: #fff;
+}
+
+
+.risk-table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.risk-table tbody tr:nth-child(odd) {
+  background-color: #fff;
+}
+
+
+.risk-table tbody tr:hover {
+  background-color: #d1e7ff;
+  transition: background-color 0.2s ease-in-out;
+}
+
+
+.risk-table input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ced4da;
+  padding: 8px;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  transition: all 0.2s ease;
+}
+
+.risk-table input:focus {
+  outline: 2px solid #0d6efd; 
+  background-color: #e7f1ff;
+}
+
+
+.btn-primary, 
+.btn-success, 
+.btn-warning {
+  font-size: 16px;
+  padding: 10px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: none;
+  color: #fff;
+  margin: 5px;
+}
+
+
+.btn-primary {
+  background-color: #007bff;
+}
+
+.btn-primary:hover {
+  background-color: #0069d9;
+}
+
+
+.btn-success {
+  background-color: #28a745;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+.btn-warning {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.btn-warning:hover {
+  background-color: #e0a800;
+}

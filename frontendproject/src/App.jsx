@@ -1,35 +1,36 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { BrowserRouter as Router, Routes, Route, Navigate, Link } from "react-router-dom";
+import RiskCrud from "./Components/RiskCrud";
+import IncidentsCrud from "./Components/IncidentsCrud";
+import Connection from "./Components/Connection"; // ✅ NEW
+import "./Components/RiskCrud.css";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
+    <Router>
       <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
+        {/* Navigation bar */}
+        <nav className="navbar navbar-expand-lg navbar-light bg-light p-2">
+          <Link className="navbar-brand me-3" to="/risk">
+            Risk Headers
+          </Link>
+          <Link className="navbar-brand me-3" to="/incidents">
+            Incidents
+          </Link>
+          <Link className="navbar-brand" to="/connection">
+            Connection
+          </Link>
+        </nav>
+
+        {/* Routes */}
+        <Routes>
+          <Route path="/" element={<Navigate to="/risk" />} />
+          <Route path="/risk" element={<RiskCrud />} />
+          <Route path="/incidents" element={<IncidentsCrud />} />
+          <Route path="/connection" element={<Connection />} /> 
+        </Routes>
       </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    </Router>
+  );
 }
 
-export default App
+export default App;
