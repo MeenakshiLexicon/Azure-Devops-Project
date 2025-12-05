@@ -5,9 +5,9 @@ namespace RiskApi.Application.Services
 {
     public static class EncryptionHelper
     {
-        // 32-byte key for AES-256
+       
         private static readonly byte[] Key = Encoding.UTF8.GetBytes("12345678901234567890123456789012"); 
-        // 16-byte IV for AES
+       
         private static readonly byte[] IV = Encoding.UTF8.GetBytes("1234567890123456"); 
 
         public static string EncryptString(string plainText)

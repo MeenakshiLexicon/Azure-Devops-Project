@@ -56,7 +56,7 @@ export default function RiskPublisher() {
       };
 
       await axios.post("/api/incidents/publish", payload);
-      alert("✅ Risk and tasks created successfully in Azure DevOps!");
+      alert("Risk and tasks created successfully in Azure DevOps!");
 
       // Reset form
       setAzureDevOpsId("");
@@ -64,7 +64,7 @@ export default function RiskPublisher() {
       setTasks([{ action: "", severity: "Medium", date: "", assignedTo: "" }]);
     } catch (err) {
       const msg = err.response?.data?.message || err.message;
-      alert("❌ Failed: " + msg);
+      alert("Failed: " + msg);
     } finally {
       setLoading(false);
     }
@@ -178,7 +178,7 @@ export default function RiskPublisher() {
                   Creating in Azure DevOps...
                 </>
               ) : (
-                "📋 Publish to Azure DevOps"
+                "Publish to Azure DevOps"
               )}
             </button>
           </div>

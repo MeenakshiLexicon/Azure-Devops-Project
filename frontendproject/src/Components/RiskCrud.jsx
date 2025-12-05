@@ -128,7 +128,7 @@ export default function RiskHeadersTable() {
     }
   };
 
-  // Clear all fields
+ 
   const handleClear = () => {
     setHeaders([{ name: "", children: [] }]);
     setDocumentName("");
@@ -154,7 +154,7 @@ export default function RiskHeadersTable() {
         </div>
       </div>
 
-      {/* Headers Table */}
+    
       <div className="table-responsive">
         <table className="table table-striped table-bordered align-middle text-center">
           <thead className="table-dark">
@@ -167,7 +167,7 @@ export default function RiskHeadersTable() {
         </table>
       </div>
 
-      {/* Buttons */}
+      
       <div className="d-flex justify-content-center mt-3 flex-wrap gap-2">
         <button className="btn btn-primary" onClick={() => handleAddRow()}>
           <FaPlus /> Add Field

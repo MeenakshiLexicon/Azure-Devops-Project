@@ -14,7 +14,7 @@ namespace RiskApi.Application.Services
             _container = client.GetContainer(databaseName, containerName);
         }
 
-        // Check if AzureDevOpsId already exists
+       
         private async Task<bool> ExistsAsync(string azureDevOpsId)
         {
             var query = new QueryDefinition("SELECT * FROM c WHERE c.AzureDevOpsId = @id")
@@ -32,7 +32,7 @@ namespace RiskApi.Application.Services
             return false;
         }
 
-        // Create new config
+       
         public async Task<AzureDevOpsConfigResponseDto> CreateAsync(AzureDevOpsConfigDto dto)
         {
             if (await ExistsAsync(dto.AzureDevOpsId))
@@ -58,7 +58,7 @@ namespace RiskApi.Application.Services
             };
         }
 
-        // Get all configs (DTO with PAT hidden)
+        
         public async Task<IEnumerable<AzureDevOpsConfigResponseDto>> GetAllAsync()
         {
             var iterator = _container.GetItemQueryIterator<AzureDevOpsConfig>();
@@ -78,7 +78,7 @@ namespace RiskApi.Application.Services
             });
         }
 
-        // Get config by AzureDevOpsId (DTO with PAT hidden)
+        
         public async Task<AzureDevOpsConfigResponseDto?> GetByAzureDevOpsIdAsync(string azureDevOpsId)
         {
             var query = new QueryDefinition("SELECT * FROM c WHERE c.AzureDevOpsId = @id")
@@ -105,7 +105,7 @@ namespace RiskApi.Application.Services
             return null;
         }
 
-        // Get full config for internal use (including PAT)
+        
         public async Task<AzureDevOpsConfig?> GetFullByAzureDevOpsIdAsync(string azureDevOpsId)
         {
             var query = new QueryDefinition("SELECT * FROM c WHERE c.AzureDevOpsId = @id")
@@ -123,7 +123,7 @@ namespace RiskApi.Application.Services
             return null;
         }
 
-        // Decrypt PAT
+      
         public string DecryptPat(AzureDevOpsConfig config)
         {
             if (config == null)
