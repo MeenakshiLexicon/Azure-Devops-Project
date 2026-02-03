@@ -15,7 +15,7 @@ namespace RiskApi.Api.Extensions
         {
            
             services.Configure<CosmosDbSettings>(configuration.GetSection("CosmosDbSettings"));
-            services.Configure<AzureDevOpsSettings>(configuration.GetSection("AzureDevOps"));
+            
 
             services.AddSingleton(s =>
             {

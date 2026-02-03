@@ -64,7 +64,7 @@ namespace RiskApi.Api.Controllers
                 new { op = "add", path = "/fields/System.Description", value = req.RiskName }
             };
 
-            var storyUrl = $"https://dev.azure.com/{configFull.Organization}/{configFull.Project}/_apis/wit/workitems/$User%20Story?api-version=7.0";
+            var storyUrl = $"https://dev.azure.com/{configFull.Organization}/{configFull.Project}/_apis/wit/workitems/$User Story?api-version=7.0";
 
             var storyContent = new StringContent(
                 JsonConvert.SerializeObject(storyOps),
